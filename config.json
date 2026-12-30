@@ -18,6 +18,7 @@
     }
   },
   "minVersion": "1.0.0",
+  "configFile": "https://raw.githubusercontent.com/pass4All/config/refs/heads/main/config.json",
   "banner": {
     "enabled": true,
     "title": {"es": "Actualización requerida", "en": "Update required"},
