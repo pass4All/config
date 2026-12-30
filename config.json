@@ -17,11 +17,11 @@
       "url": "https://tp.media/r?marker=TU_MARKER&p=...&u=https%3A%2F%2Fektatraveling.com%2F"
     }
   },
-  "minVersion": "1.0.0",
+  "minVersion": "0.1.0",
   "configFile": "https://raw.githubusercontent.com/pass4All/config/refs/heads/main/config.json",
   "banner": {
     "enabled": true,
-    "title": {"es": "Actualización requerida", "en": "Update required"},
-    "message": {"es": "Por favor, actualiza la aplicación para continuar usando los servicios.", "en": "Please update the app to continue using the services."}
+    "title": {"es": "Prueba de banner", "en": "Test banner"},
+    "message": {"es": "Este es un mensaje de prueba para el banner.", "en": "This is a test message for the banner."}
   }
 }
