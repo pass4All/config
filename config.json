@@ -2,13 +2,17 @@
   "affiliates": {
     "esim": {
       "enabled": true,
-      "title": "eSIM sin roaming",
+      "title": {"es": "eSIM sin roaming", "en": "eSIM without roaming"},
+      "description": {"es": "Accede a internet en cualquier parte del mundo sin preocupaciones.", "en": "Access the internet anywhere in the world without worries."},
+      "icon": "esim.png",
       "provider": "Airalo",
       "url": "https://tp.media/r?marker=TU_MARKER&p=...&u=https%3A%2F%2Fwww.airalo.com%2F"
     },
     "insurance": {
       "enabled": true,
-      "title": "Seguro de viaje",
+      "title": {"es": "Seguro de viaje", "en": "Travel insurance"},
+      "description": {"es": "Protege tu viaje con el mejor seguro de viaje del mercado.", "en": "Protect your trip with the best travel insurance in the market."},
+      "icon": "insurance.png",
       "provider": "EKTA",
       "url": "https://tp.media/r?marker=TU_MARKER&p=...&u=https%3A%2F%2Fektatraveling.com%2F"
     }
