@@ -1,0 +1,22 @@
+{
+  "affiliates": {
+    "esim": {
+      "enabled": true,
+      "title": "eSIM sin roaming",
+      "provider": "Airalo",
+      "url": "https://tp.media/r?marker=TU_MARKER&p=...&u=https%3A%2F%2Fwww.airalo.com%2F"
+    },
+    "insurance": {
+      "enabled": true,
+      "title": "Seguro de viaje",
+      "provider": "EKTA",
+      "url": "https://tp.media/r?marker=TU_MARKER&p=...&u=https%3A%2F%2Fektatraveling.com%2F"
+    }
+  },
+  "minVersion": "1.0.0",
+  "banner": {
+    "enabled": true,
+    "title": {"es": "Actualización requerida", "en": "Update required"},
+    "message": {"es": "Por favor, actualiza la aplicación para continuar usando los servicios.", "en": "Please update the app to continue using the services."}
+  }
+}
