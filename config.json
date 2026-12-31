@@ -20,9 +20,15 @@
   "minVersion": "0.1.0",
   "configFile": "https://raw.githubusercontent.com/pass4All/config/refs/heads/main/config.json",
   "banner": [{
-    "enabled": false,
-    "id": "test_banner",
+    "enabled": true,
+    "id": "test_banner1",
     "title": {"es": "Test banner", "en": "Test banner"},
+    "message": {"es": "Este es un mensaje de prueba para el banner.", "en": "This is a test message for the banner."}
+  },
+  {
+    "enabled": true,
+    "id": "test_banner2",
+    "title": {"es": "Test 2 banner", "en": "Test 2 banner"},
     "message": {"es": "Este es un mensaje de prueba para el banner.", "en": "This is a test message for the banner."}
   }]
 }
